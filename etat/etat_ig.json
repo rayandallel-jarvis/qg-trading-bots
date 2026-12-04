@@ -270,22 +270,22 @@
    "max": 150
   },
   "NAS100|14h": {
-   "n": 23216,
-   "moy": 2.473275,
+   "n": 23338,
+   "moy": 2.473397,
    "max": 2.5
   },
   "OR|14h": {
-   "n": 23224,
-   "moy": 0.994943,
+   "n": 23346,
+   "moy": 0.995465,
    "max": 10.6
   },
   "EURUSD|14h": {
-   "n": 23224,
+   "n": 23346,
    "moy": 0.0001,
    "max": 0.00077
   },
   "BTC|14h": {
-   "n": 30362,
+   "n": 30484,
    "moy": 150.004518,
    "max": 263
   },
@@ -619,12 +619,8 @@
  "capital": 88074.93,
  "devise": "EUR",
  "mode": "essai",
- "maj": "2026-12-04T13:01:07+00:00",
+ "maj": "2026-12-04T13:12:06+00:00",
  "erreurs": [
-  {
-   "t": "2026-11-18T21:23:37+00:00",
-   "txt": "NAS100 : trou non comblé (HTTP 403 sur GET /prices/IX.D.NASDAQ.IEN.IP : {\"errorCode\":\"error.public-api.exceeded-account-historical-data-allowance\"})"
-  },
   {
    "t": "2026-11-18T21:23:37+00:00",
    "txt": "OR : trou non comblé (HTTP 403 sur GET /prices/CS.D.CFEGOLD.CEF.IP : {\"errorCode\":\"error.public-api.exceeded-account-historical-data-allowance\"})"
@@ -700,6 +696,10 @@
   {
    "t": "2026-11-27T23:07:53+00:00",
    "txt": "prix IG : HTTP 500 sur GET /markets : {\"errorCode\":\"Service bean method[getMultipleMarketDetails] failure: Task rx.internal.schedulers.ExecutorScheduler$ExecutorSchedulerWorker@4a75fc8c rejected from java.util.concurrent.ThreadPoolExecutor@4b8f8053[Terminated, pool size = 0, active threads = 0, queu"
+  },
+  {
+   "t": "2026-12-04T13:04:39+00:00",
+   "txt": "prix IG : HTTP 400 sur GET /markets : {\"errorCode\":\"Invalid parameter=ALL\"}"
   }
  ]
 }
